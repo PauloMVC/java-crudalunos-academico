@@ -6,6 +6,15 @@
 
 Sistema desktop de gerenciamento de alunos, desenvolvido como projeto acadêmico do curso de Análise e Desenvolvimento de Sistemas (ADS) da Fatec Carapicuíba. O objetivo é aplicar operações CRUD, interfaces gráficas e persistência de dados em arquivos CSV.
 
+## Interface do Sistema
+
+O sistema possui uma interface gráfica desenvolvida
+com Java Swing, permitindo o gerenciamento de alunos
+de maneira simples e intuitiva.
+
+![Interface do CRUD de Alunos](screenshot.png)
+
+
 ## Funcionalidades
 
 - Cadastrar, listar, atualizar e remover alunos.
